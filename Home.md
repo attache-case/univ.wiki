@@ -1,5 +1,5 @@
 Welcome to the univ wiki!
 
-[utmc2017-2](utmc2017-2)
+[utmc2017](utmc2017)
 
-[hoge](Hoge)
+[1to1](1to1)
